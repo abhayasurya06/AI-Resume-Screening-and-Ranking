@@ -15,7 +15,7 @@ Recruiters can enter a job description and upload multiple candidate resumes for
 
 ### 2. Candidate Ranking & Screening Results
 The application displays ranked candidates, suitability scores, matched skills, missing skills and human review indicators.
-![Candidate Ranking Results](screenshots/candidate-ranking.png)
+![Candidate Ranking Results](screenshots/-candidate-ranking.png)
 
 **Key objectives:**
 - Automate initial resume screening.
