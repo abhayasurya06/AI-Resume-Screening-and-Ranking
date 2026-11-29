@@ -17,6 +17,13 @@ Recruiters can enter a job description and upload multiple candidate resumes for
 The application displays ranked candidates, suitability scores, matched skills, missing skills and human review indicators.
 ![Candidate Ranking Results](screenshots/-%20candidate-ranking.png)
 
+## 📌 How to Use the Application
+
+1. Launch the Streamlit application.
+2. Enter or paste the complete job description.
+3. Upload multiple candidate resumes in PDF format.
+4. Click **Evaluate Candidates**.
+
 **Key objectives:**
 - Automate initial resume screening.
 - Identify relevant and missing skills.
@@ -93,19 +100,6 @@ The application follows a modular machine learning pipeline.
                      v
           Recruiter Review & Export
 ```
-### Feature Engineering
-
-The model uses the following features:
-
-| Feature | Description |
-|---|---|
-| Skill Match Ratio | Proportion of job-related skills matched by the candidate |
-| Experience Ratio | Candidate experience relative to required experience |
-| Education Match | Whether the candidate's qualification matches the requirement |
-| Text Similarity | TF-IDF cosine similarity between resume and job description |
-| Experience Known | Indicates whether experience information is available |
-| Education Known | Indicates whether education information is available |
-
 ### Candidate Scoring
 The initial scoring system uses the following weighted components:
 
@@ -265,12 +259,7 @@ python test_features.py
 python test_predict.py
 ```
 
-## 📌 How to Use the Application
 
-1. Launch the Streamlit application.
-2. Enter or paste the complete job description.
-3. Upload multiple candidate resumes in PDF format.
-4. Click **Evaluate Candidates**.
 5. Review the candidate ranking and suitability scores.
 6. Expand individual candidate results to inspect matched skills, missing skills and assessment details.
 7. Download the candidate ranking as a CSV file.
